@@ -56,7 +56,7 @@ function add_entry_to_list($name, $link, $isdir, $size, $date, $dl)
 
 ?>
 
-<?
+<?php
 
 /* pre page load processing */
 $db = new PDO('sqlite:files.db');
